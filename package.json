@@ -1,0 +1,16 @@
+{
+  "name": "apex-horizon",
+  "version": "1.0.0",
+  "description": "APEX HORIZON - Open-World 3D Realistic Racing Desktop Game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "serve": "node server.js"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}
